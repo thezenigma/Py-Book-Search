@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Python Files
+requesttest.py
+tester.py
+
+# JSON Files
+bookjson.json
+bookjsontest1.json
+bookjsontest2.json
+bookjsontest3.json
+
+#Txt Files
+sessions.txt
+users.txt
+
+
+# Virtual environments
+.venv
